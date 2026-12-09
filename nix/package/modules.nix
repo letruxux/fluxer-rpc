@@ -23,13 +23,13 @@ stdenvNoCC.mkDerivation {
 
   dontConfigure = true;
   dontFixup = true;
-    
+
   buildPhase = ''
     runHook preBuild
 
     export BUN_INSTALL_CACHE_DIR=$(mktemp -d)
     bun install --frozen-lockfile --no-progress
-      
+
     runHook postBuild
   '';
 
@@ -41,5 +41,5 @@ stdenvNoCC.mkDerivation {
 
   outputHashAlgo = "sha256";
   outputHashMode = "recursive";
-  outputHash = "sha256-bgzZmtwrdphHgesEiA+N70VIg06MgXQ++HFvY1q/uRA=";
+  outputHash = "sha256-9iIxN5H6ZJb8eUOhc6M/W23MX24/27UcYMYNa3aKunc=";
 }

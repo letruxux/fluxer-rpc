@@ -7,7 +7,7 @@
   inherit (stdenvNoCC.hostPlatform) system;
 in stdenvNoCC.mkDerivation (final: {
   pname = "fluxer-rpc";
-  version = "0.1.0";
+  version = "0.2.0";
 
   src = ./../..;
 
@@ -31,7 +31,7 @@ in stdenvNoCC.mkDerivation (final: {
       --target=bun-${system} \
       --minify \
       --outfile ${final.pname}
-    
+
     runHook postBuild
   '';
 
